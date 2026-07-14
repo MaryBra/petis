@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Petis — Petshop do seu melhor amigo 🐾</title>
+  <meta name="description" content="Petis: comida natural, brinquedos, acessórios e banho & tosa para o seu pet. Tudo colorido, divertido e com carinho." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================ HEADER ============================================ -->
+  <header class="header">
+    <a href="#" class="logo"><span class="dot">🐾</span> Petis</a>
+    <nav class="nav-links">
+      <a href="#hero"><span class="ico">🏠</span> Início</a>
+      <a href="#products"><span class="ico">🛍️</span> Loja</a>
+      <a href="#services"><span class="ico">✂️</span> Serviços</a>
+      <a href="#contact"><span class="ico">💬</span> Contato</a>
+    </nav>
+    <button class="cart-btn">🛒<span class="cart-badge">0</span></button>
+  </header>
+
+  <!-- ============================================ HERO ============================================ -->
+  <section id="hero" class="hero paw-pattern">
+    <span class="hero-deco d1">🐾</span>
+    <span class="hero-deco d2">🐾</span>
+    <span class="hero-deco d3">🐾</span>
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="hero-badge sr">⭐ Mais de 10.000 pets felizes</span>
+        <h1 class="sr">Pet Food<br><span class="hl">natural</span> &<br>cheio de amor</h1>
+        <p class="sr">Comida natural, brinquedos divertidos, acessórios modernos e banho & tosa com carinho. Tudo para o seu melhor amigo em um só lugar.</p>
+        <div class="hero-ctas sr">
+          <a href="#products" class="btn-primary">🛍️ Comprar agora</a>
+          <a href="#services" class="btn-ghost">✂️ Agendar banho</a>
+        </div>
+        <div class="hero-stats sr">
+          <div class="hero-stat"><div class="num">500+</div><div class="lbl">Produtos</div></div>
+          <div class="hero-stat"><div class="num">4.9★</div><div class="lbl">Avaliação</div></div>
+          <div class="hero-stat"><div class="num">24h</div><div class="lbl">Entrega</div></div>
+        </div>
+      </div>
+      <div class="hero-visual sr">
+        <img class="hero-dog" src="https://media.base44.com/images/public/6a5693b9989d721b3fea4032/016df173f_generated_image.png" alt="Cachorro feliz" />
+        <img class="hero-bowl" src="https://media.base44.com/images/public/6a5693b9989d721b3fea4032/1b0213f17_generated_image.png" alt="Tigela de ração" />
+      </div>
+    </div>
+  </section>
+
+  <!-- wave divider -->
+  <div class="wave-divider">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 C240,60 480,0 720,30 C960,60 1200,0 1440,30 L1440,60 L0,60 Z" fill="#FFF8EE"/></svg>
+  </div>
+
+  <!-- ============================================ CATEGORIES ============================================ -->
+  <section class="categories" style="background: var(--berry);">
+    <div class="cat-inner">
+      <h2 class="cat-title sr">Categorias 🐶</h2>
+      <div class="cat-grid sr-stagger">
+        <div class="cat-item"><div class="cat-circle">🍖</div><span class="cat-label">Comida</span></div>
+        <div class="cat-item"><div class="cat-circle">🧸</div><span class="cat-label">Brinquedos</span></div>
+        <div class="cat-item"><div class="cat-circle">🦴</div><span class="cat-label">Petiscos</span></div>
+        <div class="cat-item"><div class="cat-circle">🎒</div><span class="cat-label">Acessórios</span></div>
+        <div class="cat-item"><div class="cat-circle">🛏️</div><span class="cat-label">Camas</span></div>
+        <div class="cat-item"><div class="cat-circle">💊</div><span class="cat-label">Saúde</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ PRODUCTS ============================================ -->
+  <section id="products" class="products">
+    <div class="prod-header">
+      <h2 class="sr">Mais <span class="accent">vendidos</span> 🏆</h2>
+      <a href="#" class="see-all sr">Ver tudo →</a>
+    </div>
+    <div class="prod-scroll">
+      <div class="product-card">
+        <span class="tag">Promo</span>
+        <img class="product-img" src="https://media.base44.com/images/public/6a5693b9989d721b3fea4032/31c988f2b_generated_image.png" alt="Ração natural" />
+        <div class="product-name">Ração Natural Premium</div>
+        <div class="product-cat">Comida · Cães</div>
+        <div class="product-bottom">
+          <span class="product-price">R$ 89,90</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img class="product-img" src="https://media.base44.com/images/public/6a5693b9989d721b3fea4032/c61b2e217_generated_image.png" alt="Brinquedo de corda" />
+        <div class="product-name">Brinquedo de Corda</div>
+        <div class="product-cat">Brinquedos</div>
+        <div class="product-bottom">
+          <span class="product-price">R$ 24,90</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="tag">Novo</span>
+        <img class="product-img" src="https://media.base44.com/images/public/6a5693b9989d721b3fea4032/7fe365bb9_generated_image.png" alt="Coleira e guia" />
+        <div class="product-name">Coleira & Guia Set</div>
+        <div class="product-cat">Acessórios</div>
+        <div class="product-bottom">
+          <span class="product-price">R$ 59,90</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img class="product-img" src="https://media.base44.com/images/public/6a5693b9989d721b3fea4032/fb084df1f_generated_image.png" alt="Cama pet" />
+        <div class="product-name">Caminha Conforto</div>
+        <div class="product-cat">Camas</div>
+        <div class="product-bottom">
+          <span class="product-price">R$ 149,90</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="tag">Top</span>
+        <img class="product-img" src="https://media.base44.com/images/public/6a5693b9989d721b3fea4032/1b0213f17_generated_image.png" alt="Tigela de ração" />
+        <div class="product-name">Tigela Anti-derrame</div>
+        <div class="product-cat">Acessórios</div>
+        <div class="product-bottom">
+          <span class="product-price">R$ 39,90</span>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ SERVICES ============================================ -->
+  <section id="services" class="services paw-pattern">
+    <div class="services-inner">
+      <h2 class="sr">Banho & Tosa ✂️</h2>
+      <p class="sub sr">Cuidado completo com carinho para o seu pet</p>
+      <div class="services-grid">
+        <div class="service-feature sr">
+          <img src="https://media.base44.com/images/public/6a5693b9989d721b3fea4032/adbdb5f6b_generated_image.png" alt="Pet após banho e tosa" />
+          <div class="overlay">
+            <h3>Spa do Pet 🛁</h3>
+            <p>Banho relaxante com produtos naturais, hidratação e perfume. Seu pet sai cheiroso e feliz!</p>
+          </div>
+        </div>
+        <div class="service-list">
+          <div class="service-card sr">
+            <div class="service-ico">🚿</div>
+            <div>
+              <h4>Banho Completo</h4>
+              <p>Shampoo, hidratante e perfume</p>
+            </div>
+            <span class="price">R$ 45</span>
+          </div>
+          <div class="service-card sr">
+            <div class="service-ico">✂️</div>
+            <div>
+              <h4>Tosa Higiênica</h4>
+              <p>Tosa nas patas e partes íntimas</p>
+            </div>
+            <span class="price">R$ 35</span>
+          </div>
+          <div class="service-card sr">
+            <div class="service-ico">💅</div>
+            <div>
+              <h4>Corte de Unhas</h4>
+              <p>Unhas sempre no tamanho certo</p>
+            </div>
+            <span class="price">R$ 20</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ PETS CATEGORIES ============================================ -->
+  <section class="pets-section">
+    <div class="pets-inner">
+      <h2 class="sr">Para todos os bichinhos 🐾</h2>
+      <div class="pets-grid sr-stagger">
+        <div class="pet-circle"><div class="pet-emoji">🐕</div><span class="pet-name">Cães</span></div>
+        <div class="pet-circle"><div class="pet-emoji">🐈</div><span class="pet-name">Gatos</span></div>
+        <div class="pet-circle"><div class="pet-emoji">🐰</div><span class="pet-name">Coelhos</span></div>
+        <div class="pet-circle"><div class="pet-emoji">🐦</div><span class="pet-name">Aves</span></div>
+        <div class="pet-circle"><div class="pet-emoji">🐢</div><span class="pet-name">Répteis</span></div>
+        <div class="pet-circle"><div class="pet-emoji">🐟</div><span class="pet-name">Peixes</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ CONTACT ============================================ -->
+  <section id="contact" class="contact">
+    <div class="contact-inner sr">
+      <h2>Fale com a gente 💬</h2>
+      <p class="sub">Tire dúvidas, agende serviços ou envie um oi!</p>
+      <form class="contact-form">
+        <div class="row">
+          <div class="field">
+            <label>Nome</label>
+            <input type="text" placeholder="Seu nome" required />
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <input type="email" placeholder="seu@email.com" required />
+          </div>
+        </div>
+        <div class="field">
+          <label>Telefone</label>
+          <input type="tel" placeholder="(11) 99999-9999" />
+        </div>
+        <div class="field">
+          <label>Mensagem</label>
+          <textarea placeholder="Conte para a gente..."></textarea>
+        </div>
+        <button type="submit">Enviar mensagem 🐶</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================================ FOOTER ============================================ -->
+  <footer class="footer">
+    <img class="footer-img" src="https://media.base44.com/images/public/6a5693b9989d721b3fea4032/709e08027_generated_image.png" alt="Cachorro feliz" />
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo"><span>🐾</span> Petis</div>
+        <p>O petshop mais divertido e colorido da cidade. Comida natural, brinquedos, acessórios e muito carinho para o seu melhor amigo.</p>
+        <div class="footer-social">
+          <a href="#">📷</a>
+          <a href="#">📘</a>
+          <a href="#">🎵</a>
+          <a href="#">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Loja</h4>
+        <ul>
+          <li><a href="#products">Comida</a></li>
+          <li><a href="#products">Brinquedos</a></li>
+          <li><a href="#products">Acessórios</a></li>
+          <li><a href="#products">Camas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#services">Serviços</a></li>
+          <li><a href="#contact">Contato</a></li>
+          <li><a href="#">Sobre nós</a></li>
+          <li><a href="#">Trabalhe conosco</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Petis Petshop · Feito com 🧡 para os pets</div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast"><span class="emoji">🐾</span><span class="msg">Item adicionado!</span></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
